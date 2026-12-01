@@ -1,0 +1,39 @@
+{
+    "schemaVersion": 1,
+    "id": "hardcover",
+    "version": "${version}",
+    "name": "Hardcover",
+    "description": "Vanilla-adjacent QOL tweaks for the Recipe Book.",
+    "authors": [
+        "dicedpixels",
+        "marshmallow"
+    ],
+    "contact": {
+        "sources": "https://github.com/dicedpixels/hardcover/"
+    },
+    "license": "MIT",
+    "icon": "assets/hardcover/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "main": [
+            "xyz.dicedpixels.hardcover.Hardcover"
+        ],
+        "modmenu": [
+            "xyz.dicedpixels.hardcover.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "hardcover.mixins.json"
+    ],
+    "accessWidener": "hardcover.classtweaker",
+    "depends": {
+        "fabricloader": ">=0.20.1",
+        "minecraft": "=26.4-pre.2",
+        "java": ">=25",
+        "fabric-api": ">=0.167.1+26.4",
+        "tessel": ">=1.0.0+26.4-pre-2"
+    },
+    "suggests": {
+        "modmenu": ">=22.0.0-alpha.8"
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "required": true,
+    "minVersion": "0.8.7",
+    "mixinextras": {
+        "minVersion": "0.5.5"
+    },
+    "package": "xyz.dicedpixels.hardcover.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "mixins": [],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "overwrites": {
+        "requireAnnotations": true
+    },
+    "client": [
+        "_accessor.AbstractRecipeBookScreenAccessor",
+        "_accessor.ClientRecipeBookAccessor",
+        "_accessor.OverlayRecipeComponentAccessor",
+        "_accessor.RecipeBookComponentAccessor",
+        "_accessor.RecipeBookPageAccessor",
+        "_accessor.RecipeButtonAccessor",
+        "_common.RecipeBookComponentMixin",
+        "_common.RecipeBookPageMixin",
+        "_invoker.ClientPacketListenerInvoker",
+        "_invoker.GuiGraphicsExtractorInvoker",
+        "_invoker.RecipeBookComponentInvoker",
+        "alternativerecipebooklayout.CraftingRecipeBookComponentMixin",
+        "alternativerecipebooklayout.FurnaceRecipeBookComponentMixin",
+        "alternativerecipebooklayout.RecipeBookComponentMixin",
+        "alternativerecipebooklayout.RecipeBookPageMixin",
+        "alternativerecipebutton.OverlayRecipeButtonMixin",
+        "alternativerecipebutton.OverlayRecipeComponentMixin",
+        "bounceanimation.ItemTabButtonMixin",
+        "bounceanimation.RecipeButtonMixin",
+        "centeredinventory.AbstractRecipeBookScreenMixin",
+        "centeredinventory.RecipeBookComponentMixin",
+        "creativetabs.ClientPacketListenerMixin",
+        "creativetabs.CraftingRecipeBookComponentMixin",
+        "creativetabs.RecipeBookComponentMixin",
+        "cyclingnavigation.RecipeBookPageMixin",
+        "mousewheelscrolling.RecipeBookComponentMixin",
+        "pinnedrecipes.OverlayRecipeButtonMixin",
+        "pinnedrecipes.RecipeButtonMixin",
+        "pinnedrecipes.RecipeCollectionMixin",
+        "quickcraft.AbstractContainerScreenMixin",
+        "quickcraft.RecipeBookComponentMixin",
+        "recipebookbutton.AbstractRecipeBookScreenMixin",
+        "recentrecipes.RecipeBookComponentMixin",
+        "recentrecipes.RecipeButtonMixin",
+        "searchoperators.RecipeBookComponentMixin",
+        "searchoperators.RecipeBookPageMixin",
+        "searchoperators.SessionSearchTreesMixin",
+        "ungroupedrecipes.ClientRecipeBookMixin",
+        "ungroupedrecipes.RecipeBookComponentMixin",
+        "ungroupedrecipes.RecipeButtonMixin"
+    ]
+}
