@@ -1,0 +1,5 @@
+classTweaker v1 official
+accessible class net/minecraft/client/gui/screens/recipebook/OverlayRecipeComponent$OverlayRecipeButton
+accessible field net/minecraft/client/gui/components/ItemTabButton ANIMATION_TIME F
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeBookComponent OFFSET_X_POSITION I
+accessible field net/minecraft/client/gui/screens/recipebook/RecipeButton ANIMATION_TIME F
