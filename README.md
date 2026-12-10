@@ -88,7 +88,7 @@ under Controls.
     </tr>
 </table>
 
-## 🧰 Development
+## 🛠️ Development
 
 Requires [Tessel](https://github.com/dicedpixels/tessel) and
 [Mod Menu](https://github.com/TerraformersMC/ModMenu).
